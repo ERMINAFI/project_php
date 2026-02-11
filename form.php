@@ -14,9 +14,10 @@
  
 </html>
 <?php
-if (isset($_GET["nome"]) && isset($_GET["cognome"])) {
+if (isset($_GET["nome"]) && isset($_GET["anni"])) {
     $nome = $_GET["nome"];
     $cognome = $_GET["cognome"];
-    echo "Ciao " . htmlspecialchars($nome, ENT_QUOTES, 'UTF-8') . " " . htmlspecialchars($cognome, ENT_QUOTES, 'UTF-8');
+    $anni = $_GET["anni"];
+    echo "Ciao " . htmlspecialchars($nome, ENT_QUOTES, 'UTF-8') ."  ". htmlspecialchars($cognome, ENT_QUOTES, 'UTF-8').  "   " . "nato nel ". htmlspecialchars($anni, ENT_QUOTES, 'UTF-8');
 }
 ?>
